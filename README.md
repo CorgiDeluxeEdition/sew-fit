@@ -12,11 +12,11 @@ Last updated 2026-12-22
 
 ### What the app uses
 
-Sew Fit stores your patterns, pieces, revisions, adjustments, private notes and preferences on your device. If you attach a photo, Apple’s photo picker shares only the picture you choose, and Sew Fit keeps a compressed copy on your device. It asks for no photo library, camera or microphone permission.
+Sew Fit stores your patterns, pieces, revisions, adjustments, private notes and preferences on your device. For a version this can include a size, the name of the person it is made for, the fabric and the month. If you attach a photo, Apple’s photo picker shares only the picture you choose, and Sew Fit keeps a compressed copy on your device. It asks for no photo library, camera or microphone permission.
 
 ### Sharing and services
 
-Apple handles purchases and restores. Private iCloud sync is off until you turn it on. It stores your projects, adjustments, private notes, photo references and appearance preferences in your own iCloud account. Photo files do not sync. A change sheet or backup goes only where you choose to share it. Change sheets leave out private notes and photos, and backup files leave out photos. If you back up your device, to iCloud or a computer, that backup includes the app’s data, photos included.
+Apple handles purchases and restores. Private iCloud sync is off until you turn it on. It stores your projects, sizes, fabrics and names you typed, adjustments, private notes, photo references and appearance preferences in your own iCloud account. Photo files do not sync. A change sheet or backup goes only where you choose to share it. Change sheets leave out private notes and photos, and backup files leave out photos. If you back up your device, to iCloud or a computer, that backup includes the app’s data, photos included.
 
 ### Keeping and deleting data
 
